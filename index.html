@@ -41,13 +41,21 @@
             height: 100px;
             background-color: white;
         }
-        .crech-triangle{
-            position: absolute;
-            top: 0;
-            left: 0;
-            border-top: 100px solid transparent;
-            border-bottom: 100px solid transparent;
-            border-left: 150 px solid #11457e;
+        .czech-triangle {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 0;
+        border-top: 100px solid transparent; 
+        border-bottom: 100px solid transparent;
+        border-left: 150px solid #11457e; 
+        }
+        
+        .czech-bottom{
+            width: 100%;
+            height: 100px;
+            background-color: #d7141a;
         }
         .iceland-bg{
             width: 100%;
@@ -63,16 +71,19 @@
         }
         .white-v{
             position: absolute;
-            left: 70px;
-            width: 100%;
-            height: 36px;
+            top: 0;
+            bottom: 0;
+            left: 70px; 
+            width: 36px;
+            height: 100%;
             background-color: white;
         }
         .red-v{
             position: absolute;
-            top: 78px;
+            top: 0;
             width: 20px;
             height: 100%;
+            left: 80px;
             background: #d7141a;
         }
         .red-h{
@@ -85,6 +96,24 @@
     </style>
 </head>
 <body>
-    
+    <div class="flag-container">
+        <div class="ukraine-blue"></div>
+        <div class="ukraine-yellow"></div>
+    </div>
+    <div class="flag-container">
+        <div class="japan-circle"></div>
+    </div>
+    <div class="flag-container">
+        <div class="czech-top"></div>
+        <div class="czech-triangle"></div>
+        <div class="czech-bottom"></div>
+    </div>
+    <div class="flag-container">
+        <div class="iceland-bg"></div>
+        <div class="white-h"></div>
+        <div class="white-v"></div>
+        <div class="red-h"></div>
+        <div class="red-v"></div>
+    </div>
 </body>
 </html>
